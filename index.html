@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexPlanet Task 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>ApexPlanet</h1>
+        <nav>
+            <a href="#form">Contact</a>
+            <a href="#gallery">Gallery</a>
+        </nav>
+    </header>
+
+    
+
+    <!-- Contact Form -->
+    <section id="form" class="card">
+        <h2>Contact Form</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <button type="submit">Submit</button>
+            <p id="msg"></p>
+        </form>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="card">
+        <h2>Image Gallery</h2>
+        <div class="images">
+            <img src="https://via.placeholder.com/150">
+            <img src="https://via.placeholder.com/150">
+            <img src="https://via.placeholder.com/150">
+        </div>
+        <button onclick="addImage()">Add Image</button>
+    </section>
+
+    <footer>
+        <p>© 2026 ApexPlanet Internship Task</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
